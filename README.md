@@ -1,6 +1,6 @@
 # rvc-release-website
 
-Public website for RVC Release Pipeline, Resonant Vision's owner-operated publishing tool: the application homepage, Privacy Policy and Terms of Service.
+Public website for RVC Release Pipeline, Resonant Vision's owner-operated publishing tool: the application homepage, Privacy Policy, Terms of Service and Meta data deletion instructions (`/meta-data-deletion/`).
 
 Served by GitHub Pages at https://release.resonantvision.net/ from the root of the `main` branch. Links are relative, so the pages also work under the default `github.io` project path.
 

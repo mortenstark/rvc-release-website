@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Meta Data Deletion Instructions | RVC Release Pipeline</title>
+<meta name="description" content="How to request deletion of data that RVC Release Pipeline holds through its Meta app for Facebook and Instagram, and how to remove the app's access.">
+<link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<a class="skip" href="#content">Skip to content</a>
+<header class="site">
+  <div class="wrap">
+    <a class="brand" href="../"><img class="brand-mark" src="../assets/favicon.svg" alt=""><span>RVC Release Pipeline<small>Resonant Vision</small></span></a>
+    <nav class="site" aria-label="Main">
+      <ul>
+        <li><a href="../">Home</a></li>
+        <li><a href="../privacy/">Privacy Policy</a></li>
+        <li><a href="../terms/">Terms of Service</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <div class="wrap">
+    <h1>Data deletion: Resonant Vision publishing tool (Meta)</h1>
+    <p class="meta">Effective 8 December 2026</p>
+
+    <p>Resonant Vision uses a private publishing tool, connected to Facebook and Instagram through a Meta app, only to publish to and check its own Facebook Page and Instagram account. The tool does not collect data about visitors, followers or any other person.</p>
+
+    <h2>What the tool stores</h2>
+    <p>On our own computer only: the Meta app id; an access token, encrypted; the ids of our own Facebook Page and Instagram account; and the ids and status values Meta returns for our own Reels and comments.</p>
+
+    <h2>How to request deletion</h2>
+    <p>If you believe the tool holds data about you, write to us at <a href="mailto:contact@resonantvision.net?subject=Meta%20data%20deletion">contact@resonantvision.net</a> with the subject "Meta data deletion". We reply within 30 days and delete any such data. Because the tool handles only our own accounts, it will usually hold none.</p>
+    <p>This address is private. Please do not use the public GitHub issues for deletion requests.</p>
+
+    <h2>How to remove the app's access</h2>
+    <p>On Facebook, open Settings and privacy &gt; Settings &gt; Business integrations, select the app, and remove it. Removing it ends the app's access to your account.</p>
+
+    <h2>What deletion does not affect</h2>
+    <p>Deleting the data stored by the tool does not delete any post, Reel or comment on Facebook or Instagram.</p>
+
+    <h2>How deletion is carried out</h2>
+    <p>The tool has no server and no automated deletion endpoint. When we receive a request, we run the tool's own deletion command on our computer, which removes every stored Meta API value, and we reply to confirm. We make the reply and the deletion by hand, so the 30-day period is our commitment and is not enforced by software. The tool's records of its own release steps keep only a placeholder and the step's status, which prevents the same release from being published twice; they hold none of the deleted values.</p>
+    <p>Meta may also send us deletion notifications. We answer each one by checking what the tool holds, and delete anything found.</p>
+    <p>More detail is in the "Facebook and Instagram" section of the <a href="../privacy/">Privacy Policy</a>.</p>
+  </div>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <ul>
+      <li><a href="../">Home</a></li>
+      <li><a href="../privacy/">Privacy Policy</a></li>
+      <li><a href="../terms/">Terms of Service</a></li>
+      <li><a href="https://www.youtube.com/t/terms">YouTube Terms of Service</a></li>
+      <li><a href="https://www.google.com/policies/privacy">Google Privacy Policy</a></li>
+    </ul>
+    <p>RVC Release Pipeline is operated by Resonant Vision. It is not affiliated with, endorsed by or sponsored by Google, YouTube, Meta, Facebook or Instagram.</p>
+  </div>
+</footer>
+</body>
+</html>
